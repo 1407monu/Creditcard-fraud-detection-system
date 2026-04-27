@@ -65,10 +65,3 @@ Add deep learning models
 Deploy using Streamlit web app
 Real-time fraud detection system
 Feature importance analysis
-👩‍💻 Author
-
-Your Name
-
-⭐ If you like this project
-
-Give it a ⭐ on GitHub!
